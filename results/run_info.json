@@ -1,0 +1,27 @@
+{
+  "split": {
+    "train": 2697,
+    "validation": 899,
+    "holdout": 900,
+    "pos_rate": {
+      "train": 0.10344827586206896,
+      "validation": 0.10344827586206896,
+      "holdout": 0.10333333333333333
+    }
+  },
+  "lambda_star": 100.0,
+  "profile": "Balanced",
+  "structural_check": "zero differences in all 9 non-relative-age channels (train/validation/holdout)",
+  "reference_val": {
+    "lambda": 0.0,
+    "ipw": false,
+    "AUC": 0.92550939637308,
+    "F1": 0.657419342566671,
+    "Brier": 0.052531970043977104,
+    "ECE": 0.019668873161917316,
+    "AbsQ1Q4Gap": 0.009619158692657948,
+    "MeanRACG": 0.015425793826580048,
+    "Q4Recall": 0.5555555555555555
+  },
+  "runtime_s": 304.9139356613159
+}

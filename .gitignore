@@ -1,0 +1,4 @@
+# raw Kaggle files and intermediate data are not redistributed
+data/
+__pycache__/
+*.pyc

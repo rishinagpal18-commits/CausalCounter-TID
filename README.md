@@ -65,6 +65,6 @@ Selected λ = 100 (validation only). All models under-predict late-born (Q4) pla
 
 Earlier versions of this code (raw-rating representation, three seeds) are in the git history.
 
-## License
+## Data license
 
-Code: MIT. Data: see the Kaggle dataset page.
+See the Kaggle dataset page for the terms of use of the data.

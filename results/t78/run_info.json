@@ -1,0 +1,23 @@
+{
+  "split": {
+    "tr": 2697,
+    "va": 899,
+    "te": 900
+  },
+  "pos_rate": {
+    "tr": 0.05153874680399895,
+    "va": 0.051167964935302734,
+    "te": 0.05111110955476761
+  },
+  "lambda_star": 100.0,
+  "profile": "fixed from main experiment",
+  "seeds": [
+    21,
+    42,
+    63,
+    84,
+    105
+  ],
+  "mean_abs_standardized_shift_perf_channels_jan_vs_jul": 0.05157499015331268,
+  "runtime_s": 183.51113438606262
+}

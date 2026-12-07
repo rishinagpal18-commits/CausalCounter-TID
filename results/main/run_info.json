@@ -1,0 +1,23 @@
+{
+  "split": {
+    "tr": 2697,
+    "va": 899,
+    "te": 900
+  },
+  "pos_rate": {
+    "tr": 0.1034482792019844,
+    "va": 0.1034482792019844,
+    "te": 0.10333333164453506
+  },
+  "lambda_star": 100.0,
+  "profile": "Balanced",
+  "seeds": [
+    21,
+    42,
+    63,
+    84,
+    105
+  ],
+  "mean_abs_standardized_shift_perf_channels_jan_vs_jul": 0.05246169492602348,
+  "runtime_s": 713.9818732738495
+}

@@ -1,0 +1,7 @@
+model,signed_Q1minusQ4_mean_score,sd
+Baseline,-0.03337573,0.005183061
+Unawareness,-0.014126701,0.001822833
+Raw ratings + unawareness,-0.04200698,0.0024236422
+Propensity-only,-0.042451162,0.005673569
+CF-only,-0.03110301,0.0010151486
+CausalCounter-TID,-0.027983095,0.0019417412

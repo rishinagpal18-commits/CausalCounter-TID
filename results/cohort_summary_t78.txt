@@ -1,0 +1,9 @@
+threshold=78
+athletes=4496 rows=11493 mean_obs=2.56
+obs_per_athlete={1: 1184, 2: 894, 3: 1151, 4: 1267}
+positive_rate=0.0514 S_rate=0.1759 present_late=0.5080
+quartile_counts={1: 1416, 2: 1037, 3: 1157, 4: 886}
+quartile_share={1: 0.3149, 2: 0.2306, 3: 0.2573, 4: 0.1971}
+chi2=144.12 p=4.88e-31 Q1/Q4=1.598
+elite_rate_by_quartile={1: 0.0466, 2: 0.0559, 3: 0.0536, 4: 0.0508}
+mean_abs_pct_shift_jan_vs_jul={'power_strength': 0.0271, 'skill_ball_control': 0.0245, 'movement_sprint_speed': 0.0164, 'movement_agility': 0.0147, 'power_jumping': 0.0169, 'overall': 0.0436}
